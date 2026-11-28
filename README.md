@@ -4,7 +4,7 @@ Mineplace3D is a free and open-source voxel-based sandbox game inspired by Minec
 
 ## Contributing
 
-We welcome contributions from the community! If you're interested in helping out with development, bug fixes, or new features, please read [the contributing guidelines])(CONTRIBUTING.md).
+We welcome contributions from the community! If you're interested in helping out with development, bug fixes, or new features, please read [the contributing guidelines](CONTRIBUTING.md).
 
 ## Download
 
