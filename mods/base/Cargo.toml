@@ -1,0 +1,10 @@
+[package]
+name = "base"
+version = "0.1.0-gamma"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+mp3d-mod-sdk = { version = "0.0.0", path = "../../sdk/mp3d-mod-sdk" }

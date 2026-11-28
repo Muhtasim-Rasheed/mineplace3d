@@ -1,0 +1,14 @@
+[package]
+name = "mod-host"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+fxhash = "0.2.1"
+include_dir = "0.7.4"
+log = "0.4.35"
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.2.3"
+wasmtime = { version = "51.0.0", features = ["component-model"] }
+wasmtime-wasi = "51.0.0"

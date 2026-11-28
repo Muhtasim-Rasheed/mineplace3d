@@ -82,6 +82,8 @@ jobs:
             manifest.latest.alpha = version;
           } else if (version.includes("beta")) {
             manifest.latest.beta = version;
+          } else if (version.includes("gamma")) {
+            manifest.latest.gamma = version;
           } else {
             manifest.latest.stable = version;
           }

@@ -1,0 +1,16 @@
+package mp3d:api;
+
+interface host {
+	info: func(msg: string);
+	warn: func(msg: string);
+	error: func(msg: string);
+}
+
+interface guest {
+	init: func();
+}
+
+world mp3d-mod {
+	import host;
+	export guest;
+}
