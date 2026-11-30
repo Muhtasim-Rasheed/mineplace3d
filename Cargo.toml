@@ -2,8 +2,13 @@
 resolver = "3"
 members = [
     "crates/mod-host",
-    "crates/common",
-    "sdk/mp3d-mod-sdk",
+    "crates/shared",
+		"crates/world",
     "mods/base",
+    "sdk/mp3d-mod-sdk",
 		"xtask",
+		"crates/common",
 ]
+
+[workspace.package]
+version = "0.1.0-gamma"

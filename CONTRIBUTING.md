@@ -15,8 +15,10 @@ The client and server are not created yet, only the core of Mineplace3D so `carg
 
 ## What each crate is for
 
-- `crates/common` - Used both by the client and the server
+- `crates/common` - Common things such as identifiers
 - `crates/mod-host` - Loads and manages mods
+- `crates/shared` - Used both by the client and the server
+- `crates/world` - Manages blocks, chunks, worlds, etc.
 - `mods/base` - Contains all the vanilla blocks, items and all that stuff
 - `sdk/mp3d-mod-sdk` - SDK for building Mineplace3D mods
 - `xtask` - The `cargo xtask` command

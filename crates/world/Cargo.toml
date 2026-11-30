@@ -1,0 +1,10 @@
+[package]
+name = "world"
+version.workspace = true
+edition = "2024"
+
+[dependencies]
+bitvec = "1.1.1"
+common = { path = "../common" }
+fxhash = "0.2.1"
+glam = "0.34.3"

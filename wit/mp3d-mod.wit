@@ -1,9 +1,14 @@
 package mp3d:api;
 
 interface host {
+	record mod-id { name: string, version: string }
+	record identifier { mod-id: mod-id, name: string }
+
 	info: func(msg: string);
 	warn: func(msg: string);
 	error: func(msg: string);
+
+	new-identifier: func(name: string) -> identifier;
 }
 
 interface guest {

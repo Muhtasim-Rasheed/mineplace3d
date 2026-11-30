@@ -1,10 +1,13 @@
 [package]
 name = "base"
-version = "0.1.0-gamma"
+version.workspace = true
 edition = "2024"
+
+[package.metadata.mp3d]
+id = "base"
 
 [lib]
 crate-type = ["cdylib"]
 
 [dependencies]
-mp3d-mod-sdk = { version = "0.0.0", path = "../../sdk/mp3d-mod-sdk" }
+mp3d-mod-sdk = { path = "../../sdk/mp3d-mod-sdk" }

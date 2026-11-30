@@ -60,6 +60,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 
 [[package]]
+name = "bitvec"
+version = "1.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ddcec3d12c579d40898fe0a9a358a803c23e9c52ca3c425707f81c9436211837"
+dependencies = [
+ "funty",
+ "radium",
+ "tap",
+ "wyz",
+]
+
+[[package]]
 name = "block-buffer"
 version = "0.10.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -162,10 +174,7 @@ dependencies = [
 
 [[package]]
 name = "common"
-version = "0.0.0"
-dependencies = [
- "mod-host",
-]
+version = "0.1.0-gamma"
 
 [[package]]
 name = "core_detect"
@@ -524,6 +533,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "funty"
+version = "2.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e6d5a32815ae3f33302d95fdcb2ce17862f8c65363dcfd29360480ba1001fc9c"
+
+[[package]]
 name = "futures"
 version = "0.3.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -643,6 +658,12 @@ dependencies = [
  "indexmap",
  "stable_deref_trait",
 ]
+
+[[package]]
+name = "glam"
+version = "0.34.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "627003914c6057c9c8f0832ee4f870b5a4f599d0cfa83f4072675114860cd0ff"
 
 [[package]]
 name = "hashbrown"
@@ -960,9 +981,10 @@ dependencies = [
 
 [[package]]
 name = "mod-host"
-version = "0.0.0"
+version = "0.1.0-gamma"
 dependencies = [
  "anyhow",
+ "common",
  "fxhash",
  "include_dir",
  "log",
@@ -974,7 +996,7 @@ dependencies = [
 
 [[package]]
 name = "mp3d-mod-sdk"
-version = "0.0.0"
+version = "0.1.0-gamma"
 dependencies = [
  "wit-bindgen",
 ]
@@ -1114,6 +1136,12 @@ name = "r-efi"
 version = "6.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
+
+[[package]]
+name = "radium"
+version = "0.7.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "dc33ff2d4973d518d823d61aa239014831e521c75da58e3df4840d3f47749d09"
 
 [[package]]
 name = "rand"
@@ -1298,6 +1326,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "shared"
+version = "0.1.0-gamma"
+dependencies = [
+ "common",
+ "mod-host",
+ "world",
+]
+
+[[package]]
 name = "shlex"
 version = "2.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1372,6 +1409,12 @@ dependencies = [
  "quote",
  "syn 3.0.10",
 ]
+
+[[package]]
+name = "tap"
+version = "1.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "55937e1799185b12863d447f42597ed69d9928686b8d88a1df17376a097d8369"
 
 [[package]]
 name = "target-lexicon"
@@ -2245,10 +2288,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "world"
+version = "0.1.0-gamma"
+dependencies = [
+ "bitvec",
+ "common",
+ "fxhash",
+ "glam",
+]
+
+[[package]]
 name = "writeable"
 version = "0.6.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc"
+
+[[package]]
+name = "wyz"
+version = "0.5.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "05f360fc0b24296329c78fda852a1e9ae82de9cf7b27dae4b7f62f118f77b9ed"
+dependencies = [
+ "tap",
+]
 
 [[package]]
 name = "xtask"
@@ -2256,6 +2318,9 @@ version = "0.0.0"
 dependencies = [
  "anyhow",
  "cargo_metadata",
+ "serde",
+ "serde_json",
+ "toml",
 ]
 
 [[package]]

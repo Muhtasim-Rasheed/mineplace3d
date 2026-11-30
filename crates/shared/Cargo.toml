@@ -1,0 +1,9 @@
+[package]
+name = "shared"
+version.workspace = true
+edition = "2024"
+
+[dependencies]
+common = { path = "../common" }
+mod-host = { path = "../mod-host" }
+world = { path = "../world" }

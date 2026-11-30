@@ -1,6 +1,5 @@
+use common::mod_id::ModId;
 use fxhash::FxHashMap;
-
-use crate::ModId;
 
 #[derive(serde::Deserialize)]
 pub struct Manifest {

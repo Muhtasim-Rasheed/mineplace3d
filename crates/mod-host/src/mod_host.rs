@@ -1,3 +1,4 @@
+use common::mod_id::ModId;
 use fxhash::FxHashMap;
 use wasmtime::{
     Config, Engine, Store, StoreLimitsBuilder,
@@ -6,8 +7,7 @@ use wasmtime::{
 use wasmtime_wasi::{ResourceTable, WasiCtxBuilder};
 
 use crate::{
-    ModId, Mp3dMod, loaded_mod::LoadedMod, manifest::Manifest, mod_source::ModSource,
-    mod_state::ModState,
+    Mp3dMod, loaded_mod::LoadedMod, manifest::Manifest, mod_source::ModSource, mod_state::ModState,
 };
 
 pub struct ModHost {
